@@ -1,0 +1,6 @@
+APPLE 123 APPLE 21 Male
+MANGO MANGO MANGO 19 Male
+HII HII HII 29 Female
+Hrishik Hrishik Hrishik 19 Male
+Bruce 1234 Bruce 25 Male
+Mark 1234 Mark 22 Female
